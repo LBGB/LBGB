@@ -1,0 +1,434 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.14f1 (eff2de9070d8) revision 15725278'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.22631) 64bit Core' Language: 'en' Physical Memory: 15654 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.14f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+C:/Users/bryan/Documents/Xnodetree
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+51813
+Successfully changed project path to: C:/Users/bryan/Documents/Xnodetree
+C:/Users/bryan/Documents/Xnodetree
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [10764] Host "[IP] 10.196.40.129 [Port] 0 [Flags] 2 [Guid] 559533022 [EditorId] 559533022 [Version] 1048832 [Id] WindowsEditor(7,GameJam) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [10764] Host "[IP] 10.196.40.129 [Port] 0 [Flags] 2 [Guid] 559533022 [EditorId] 559533022 [Version] 1048832 [Id] WindowsEditor(7,GameJam) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+Refreshing native plugins compatible for Editor in 8.09 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.14f1 (eff2de9070d8)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.14f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/bryan/Documents/Xnodetree/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 6GB Laptop GPU (ID=0x25ac)
+    Vendor:   NVIDIA
+    VRAM:     6002 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.14f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.14f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.14f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56580
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.14f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006589 seconds.
+- Loaded All Assemblies, in  0.442 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.333 seconds
+Domain Reload Profiling: 773ms
+	BeginReloadAssembly (131ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (178ms)
+		LoadAssemblies (129ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (176ms)
+			TypeCache.Refresh (174ms)
+				TypeCache.ScanAssembly (155ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (333ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (268ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (186ms)
+			ProcessInitializeOnLoadMethodAttributes (64ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.726 seconds
+Refreshing native plugins compatible for Editor in 2.78 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.482 seconds
+Domain Reload Profiling: 1207ms
+	BeginReloadAssembly (148ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (21ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (504ms)
+		LoadAssemblies (371ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (217ms)
+			TypeCache.Refresh (192ms)
+				TypeCache.ScanAssembly (168ms)
+			ScanForSourceGeneratedMonoScriptInfo (18ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (482ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (362ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (45ms)
+			ProcessInitializeOnLoadAttributes (278ms)
+			ProcessInitializeOnLoadMethodAttributes (27ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 3.08 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3129 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (56.8 KB). Loaded Objects now: 3590.
+Memory consumption went from 123.0 MB to 123.0 MB.
+Total: 4.459100 ms (FindLiveObjects: 0.281500 ms CreateObjectMapping: 0.100900 ms MarkObjects: 3.974500 ms  DeleteObjects: 0.101500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 69714.233623 seconds.
+  path: Assets/Scenes
+  artifactKey: Guid(76929fad910ae5b49b78459b4b645072) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes using Guid(76929fad910ae5b49b78459b4b645072) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '66dc751990bb639074ab6fa220e4aa8d') in 0.002772 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 39.179351 seconds.
+  path: Assets/xNode-master/xNode-master/CONTRIBUTING.md
+  artifactKey: Guid(bc1db8b29c76d44648c9c86c2dfade6d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/CONTRIBUTING.md using Guid(bc1db8b29c76d44648c9c86c2dfade6d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '0f31f2bb6ceec5b5d9a3c339047afe8a') in 0.182024 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000523 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Attributes/NodeEnum.cs
+  artifactKey: Guid(10a8338f6c985854697b35459181af0a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Attributes/NodeEnum.cs using Guid(10a8338f6c985854697b35459181af0a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '6c0d57a3bcf488730bf2d92605ec527f') in 0.087610 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/NodePort.cs
+  artifactKey: Guid(7dd2f76ac25c6f44c9426dff3e7491a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/NodePort.cs using Guid(7dd2f76ac25c6f44c9426dff3e7491a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '7b6a6eb097cc08afc5ec1da60665bc9e') in 0.017951 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditor.cs
+  artifactKey: Guid(712c3fc5d9eeb4c45b1e23918df6018f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditor.cs using Guid(712c3fc5d9eeb4c45b1e23918df6018f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '3daf0c94fb884ded1166dfb553eccc65') in 0.014865 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/code/xnodecode/DialougeCode/NPCDilouge.cs
+  artifactKey: Guid(074746368247cf840ae4b2deca6fe4c8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/code/xnodecode/DialougeCode/NPCDilouge.cs using Guid(074746368247cf840ae4b2deca6fe4c8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'c9aefc3c9b7b6bf27d6073749039d0dc') in 0.016549 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/GraphAndNodeEditor.cs
+  artifactKey: Guid(bdd6e443125ccac4dad0665515759637) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/GraphAndNodeEditor.cs using Guid(bdd6e443125ccac4dad0665515759637) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'f29cec54d6df5396f1b50c090014ce98') in 0.022235 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/NodeGraphEditor.cs
+  artifactKey: Guid(ddcbb5432255d3247a0718b15a9c193c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/NodeGraphEditor.cs using Guid(ddcbb5432255d3247a0718b15a9c193c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'e1b0152682299e15b16b17d85295fabe') in 0.018694 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/GraphRenameFixAssetProcessor.cs
+  artifactKey: Guid(65da1ff1c50a9984a9c95fd18799e8dd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/GraphRenameFixAssetProcessor.cs using Guid(65da1ff1c50a9984a9c95fd18799e8dd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'f36c445a9bc7865c9cfa378016519206') in 0.020668 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/code/xnodecode/Corecode/Rootnode.cs
+  artifactKey: Guid(3a277a1c9eedd5b4ab570bc8a912217b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/code/xnodecode/Corecode/Rootnode.cs using Guid(3a277a1c9eedd5b4ab570bc8a912217b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'a102cd9267771b7967bc13d167825697') in 0.022033 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Node.cs
+  artifactKey: Guid(f26231e5ab9368746948d0ea49e8178a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Node.cs using Guid(f26231e5ab9368746948d0ea49e8178a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '19aae961bdcc0faa9220d6ecec128525') in 0.024147 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/SceneGraphEditor.cs
+  artifactKey: Guid(aea725adabc311f44b5ea8161360a915) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/SceneGraphEditor.cs using Guid(aea725adabc311f44b5ea8161360a915) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'd5e55463ebcc8cb74ec12d03f2dbd83c') in 0.015244 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditorReflection.cs
+  artifactKey: Guid(c78a0fa4a13abcd408ebe73006b7b1bb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditorReflection.cs using Guid(c78a0fa4a13abcd408ebe73006b7b1bb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'd84ec9fb88433a651a19ab47888e5f2a') in 0.017270 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/xNode-master/xNode-master/LICENSE.md
+  artifactKey: Guid(77523c356ccf04f56b53e6527c6b12fd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/LICENSE.md using Guid(77523c356ccf04f56b53e6527c6b12fd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '750bce0df6a4e8b2b19d94401001d1a0') in 0.028391 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditorWindow.cs
+  artifactKey: Guid(5ce2bf59ec7a25c4ba691cad7819bf38) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditorWindow.cs using Guid(5ce2bf59ec7a25c4ba691cad7819bf38) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '16b497fc695dff608feb950126593a6d') in 0.019614 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000457 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/Resources/xnode_node.png
+  artifactKey: Guid(2fea1dcb24935ef4ca514d534eb6aa3d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/Resources/xnode_node.png using Guid(2fea1dcb24935ef4ca514d534eb6aa3d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'f17d09a30b4a89c26b304e1530d4b234') in 0.092297 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/Resources/xnode_dot.png
+  artifactKey: Guid(75a1fe0b102226a418486ed823c9a7fb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/Resources/xnode_dot.png using Guid(75a1fe0b102226a418486ed823c9a7fb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '12f2b9c609f829c8dab6af82f83b6fd7') in 0.062052 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/Internal/RerouteReference.cs
+  artifactKey: Guid(399f3c5fb717b2c458c3e9746f8959a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/Internal/RerouteReference.cs using Guid(399f3c5fb717b2c458c3e9746f8959a3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'a59f45d4c42439fb1148561b0b4d6b4e') in 0.019775 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/Drawers/Odin/OutputAttributeDrawer.cs
+  artifactKey: Guid(e7ebd8f2b42e2384aa109551dc46af88) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/Drawers/Odin/OutputAttributeDrawer.cs using Guid(e7ebd8f2b42e2384aa109551dc46af88) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '94c5e1ad168b439208f55256cd3473ee') in 0.017440 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/code/xnodecode/DialougeCode/playerDilouge.cs
+  artifactKey: Guid(0c90144d34ea72748a07d1ba655439e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/code/xnodecode/DialougeCode/playerDilouge.cs using Guid(0c90144d34ea72748a07d1ba655439e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '50d35b6f78eb0fd0dc309a9429ea9aa2') in 0.027500 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/NodeDataCache.cs
+  artifactKey: Guid(64ea6af1e195d024d8df0ead1921e517) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/NodeDataCache.cs using Guid(64ea6af1e195d024d8df0ead1921e517) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'a9edd0f9135a6c75f32418b2d16dd30e') in 0.030851 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditorUtilities.cs
+  artifactKey: Guid(120960fe5b50aba418a8e8ad3c4c4bc8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/NodeEditorUtilities.cs using Guid(120960fe5b50aba418a8e8ad3c4c4bc8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'a7a5bf5dc2fa5fa283d25fba312127b9') in 0.022624 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Attributes/PortTypeOverrideAttribute.cs
+  artifactKey: Guid(1410c1437e863ab4fac7a7428aaca35b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Attributes/PortTypeOverrideAttribute.cs using Guid(1410c1437e863ab4fac7a7428aaca35b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '8a8fff3ddf2a22247278951a1136216c') in 0.035501 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/SceneGraph.cs
+  artifactKey: Guid(7915171fc13472a40a0162003052d2db) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/SceneGraph.cs using Guid(7915171fc13472a40a0162003052d2db) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '6ba0a7d1e16797125a7772e1f6325b72') in 0.026689 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/Drawers/NodeEnumDrawer.cs
+  artifactKey: Guid(83db81f92abadca439507e25d517cabe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/Drawers/NodeEnumDrawer.cs using Guid(83db81f92abadca439507e25d517cabe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '8672d11364b734b20c127ede81528702') in 0.022085 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/Drawers/Odin/InNodeEditorAttributeProcessor.cs
+  artifactKey: Guid(3cf2561fbfea9a041ac81efbbb5b3e0d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/Drawers/Odin/InNodeEditorAttributeProcessor.cs using Guid(3cf2561fbfea9a041ac81efbbb5b3e0d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '405903433461270dfcf05c20ab85d111') in 0.021645 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/xNode-master/xNode-master/package.json
+  artifactKey: Guid(e9869d68f06b74538a01e9b8e406159e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/package.json using Guid(e9869d68f06b74538a01e9b8e406159e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: '713ff912af332ce3ac5c9e4b868b015c') in 0.036702 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/xNode-master/xNode-master/Scripts/Editor/Resources/xnode_dot_outer.png
+  artifactKey: Guid(434ca8b4bdfa5574abb0002bbc9b65ad) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/xNode-master/xNode-master/Scripts/Editor/Resources/xnode_dot_outer.png using Guid(434ca8b4bdfa5574abb0002bbc9b65ad) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) Generated GUIDs only implemented for interfaces!
+ -> (artifact id: 'daaafb29932a0272dc0a802176d9ca48') in 0.060329 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: The I/O operation has been aborted because of either a thread exit or an application request.
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
